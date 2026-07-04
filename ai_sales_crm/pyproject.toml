@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-sales-crm"
+version = "1.0.0"
+description = "AI-powered Sales Automation CRM"
+requires-python = ">=3.11"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/ai_sales_crm"]
+
+[tool.uv.workspace]
+members = [
+    "backend",
+]
